@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>KINETIC | High-End Fitness</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#ffffff",
+                        "surface-variant": "#262626",
+                        "error-container": "#b92902",
+                        "tertiary-dim": "#b788f3",
+                        "surface-bright": "#2c2c2c",
+                        "surface-tint": "#ff8d8c",
+                        "secondary-fixed-dim": "#ffadbe",
+                        "on-tertiary": "#481680",
+                        "on-secondary-fixed": "#6a0a2e",
+                        "error": "#ff7351",
+                        "inverse-surface": "#fcf9f8",
+                        "inverse-primary": "#bc152d",
+                        "on-tertiary-fixed-variant": "#4d1c85",
+                        "background": "#0e0e0e",
+                        "outline": "#767575",
+                        "on-secondary-container": "#ffc0cc",
+                        "on-tertiary-fixed": "#25004b",
+                        "tertiary-fixed-dim": "#bd8df9",
+                        "primary-container": "#ff7576",
+                        "on-background": "#ffffff",
+                        "primary-fixed-dim": "#ff595f",
+                        "tertiary-container": "#c292ff",
+                        "on-secondary": "#560022",
+                        "inverse-on-surface": "#565555",
+                        "secondary": "#fb7e9e",
+                        "outline-variant": "#484847",
+                        "surface-container-highest": "#262626",
+                        "on-primary-fixed-variant": "#60000f",
+                        "surface-container": "#1a1a1a",
+                        "on-primary": "#640010",
+                        "surface-container-low": "#131313",
+                        "surface-dim": "#0e0e0e",
+                        "primary-dim": "#ff7072",
+                        "surface-container-high": "#20201f",
+                        "primary-fixed": "#ff7576",
+                        "on-tertiary-container": "#3d0175",
+                        "surface-container-lowest": "#000000",
+                        "secondary-fixed": "#ffc2cd",
+                        "tertiary-fixed": "#c99dff",
+                        "error-dim": "#d53d18",
+                        "on-secondary-fixed-variant": "#902b4a",
+                        "on-primary-fixed": "#000000",
+                        "secondary-container": "#832040",
+                        "on-error": "#450900",
+                        "on-surface-variant": "#adaaaa",
+                        "surface": "#0e0e0e",
+                        "tertiary": "#cda4ff",
+                        "primary": "#ff8d8c",
+                        "on-primary-container": "#4e000a",
+                        "secondary-dim": "#f17796",
+                        "on-error-container": "#ffd2c8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .kinetic-pulse-bg {
+            background: radial-gradient(circle at 20% 30%, rgba(255, 141, 140, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(251, 126, 158, 0.1) 0%, transparent 50%);
+        }
+
+        .text-outline {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+            color: transparent;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary">
+    <!-- Top Navigation Shell -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto left-1/2 -translate-x-1/2">
+        <div class="text-2xl font-black italic tracking-tighter text-white">KINETIC</div>
+        <div class="hidden md:flex gap-12 items-center font-space-grotesk uppercase tracking-tighter">
+            <a class="text-red-500 font-bold border-b-2 border-red-500 pb-1" href="#">Home</a>
+            <a class="text-zinc-400 font-medium hover:text-white transition-colors" href="#">About</a>
+            <a class="text-zinc-400 font-medium hover:text-white transition-colors" href="#">Services</a>
+            <a class="text-zinc-400 font-medium hover:text-white transition-colors" href="#">Contact</a>
+        </div>
+        <button
+            class="bg-primary text-on-primary px-8 py-2 font-bold uppercase tracking-widest text-sm rounded-md hover:scale-105 transition-transform duration-300 active:scale-95">
+            Join Now
+        </button>
+    </nav>
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="relative min-h-[921px] flex items-center px-8 md:px-16 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover opacity-40 mix-blend-luminosity"
+                    data-alt="Intense atmosphere of a high-end gym with industrial lighting, dark metallic equipment, and a powerful sense of focused energy"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSQGJK7op-U8et-96SeKfdE_tmEbcYFhGAPyVmk24ucOMXCpwUH87lu0OvIz-XqgEciv5IGwmwkjm-2rRywuwiOn2V2Kq6W2_DrbHxuRMpNfEGWuhAKrfnzFptrz2e5N-JxeyB1eTgWjTCQFVxyR1KH1Fs-Fb6UupmWgjbUmpc5n2DmgIMfXYxNmfPWQ8glgcmwYfokh-16JatKwjFV23PPXBB02o-EDCsTo58eTYexqQwM7D8Dhn9yuT4reNsOOZoAUREoYYm98ri" />
+                <div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+            </div>
+            <div class="relative z-10 max-w-4xl">
+                <span
+                    class="inline-block bg-primary text-on-primary px-4 py-1 font-label text-xs font-bold tracking-[0.2em] mb-6 uppercase">
+                    Unleash Your Potential
+                </span>
+                <h1 class="font-headline text-6xl md:text-8xl font-bold leading-[0.9] tracking-tighter uppercase mb-8">
+                    BUILD YOUR <span class="text-primary italic">DREAM</span> BODY
+                </h1>
+                <p class="font-body text-on-surface-variant text-lg md:text-xl max-w-xl mb-10 leading-relaxed">
+                    Experience fitness beyond the limits. High-velocity training meets editorial sophistication in a
+                    space designed for elite performance and raw energy.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6">
+                    <button
+                        class="bg-primary text-on-primary px-10 py-4 font-bold uppercase tracking-widest text-base rounded-md hover:scale-105 transition-transform duration-300 shadow-xl shadow-primary/20">
+                        Join Now
+                    </button>
+                    <button
+                        class="border border-white/20 text-white px-10 py-4 font-bold uppercase tracking-widest text-base rounded-md hover:bg-white hover:text-background transition-all duration-300">
+                        View Programs
+                    </button>
+                </div>
+            </div>
+            <!-- Kinetic Background Element -->
+            <div class="absolute -right-20 top-1/2 -translate-y-1/2 hidden lg:block opacity-10 rotate-90">
+                <span
+                    class="text-[12rem] font-headline font-black text-outline uppercase tracking-tighter select-none whitespace-nowrap">
+                    KINETIC PERFORMANCE
+                </span>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section class="py-32 px-8 md:px-16 bg-surface-container-low kinetic-pulse-bg">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+                <div class="relative group">
+                    <div
+                        class="absolute -inset-4 bg-primary/20 rounded-md scale-95 group-hover:scale-100 transition-transform duration-500">
+                    </div>
+                    <img class="relative z-10 rounded-md object-cover w-full h-[600px] grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl shadow-black/50"
+                        data-alt="Cinematic shot of a dedicated athlete performing a heavy deadlift in a dark studio with dramatic rim lighting and chalk dust in the air"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAXOc5LLAMy1WmESHKz7Htn24ageqSDF7XdXin5ytphKqNhj08hNfrq_eqG77TODdWEWnnjrKc7UQpGrDBhyd3ywme3otp3N8Zwlj5m_Q_qSCA6yXH6HKdTRGLLHPXVfOpGB5TKTaa8wxMm25PcxtrBi1Ca09y-miBpQ-BHBcJnzuQ-VBddX2A-zBB8xwrYdmni6oL5bj0puYeCNGZD33NTXkXdTc0izwFADqEtsq9hhWhuXfkS3rxbuB6E20zWSZ_lQq5jeMqsxv_" />
+                </div>
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <label class="font-label text-primary font-bold tracking-[0.2em] text-sm uppercase">Legacy of
+                            Power</label>
+                        <h2 class="font-headline text-5xl font-bold uppercase tracking-tighter leading-tight">
+                            WHY CHOOSE <span class="italic text-primary">KINETIC</span>?
+                        </h2>
+                    </div>
+                    <p class="font-body text-on-surface-variant text-lg leading-relaxed">
+                        We don't just provide equipment; we curate an environment of high-velocity motion and elite
+                        instruction. Our philosophy centers on raw energy and technical precision, ensuring every pulse
+                        counts toward your evolution.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-6">
+                        <div class="space-y-2">
+                            <span class="font-headline text-3xl font-bold text-primary">24/7</span>
+                            <p class="text-sm font-label uppercase tracking-widest text-zinc-400">Elite Access</p>
+                        </div>
+                        <div class="space-y-2">
+                            <span class="font-headline text-3xl font-bold text-primary">150+</span>
+                            <p class="text-sm font-label uppercase tracking-widest text-zinc-400">Unique Programs</p>
+                        </div>
+                        <div class="space-y-2">
+                            <span class="font-headline text-3xl font-bold text-primary">0%</span>
+                            <p class="text-sm font-label uppercase tracking-widest text-zinc-400">Compromise</p>
+                        </div>
+                        <div class="space-y-2">
+                            <span class="font-headline text-3xl font-bold text-primary">Top</span>
+                            <p class="text-sm font-label uppercase tracking-widest text-zinc-400">Tier Gear</p>
+                        </div>
+                    </div>
+                    <div class="pt-8">
+                        <button
+                            class="group relative overflow-hidden text-primary font-bold uppercase tracking-widest py-2">
+                            Our Mission
+                            <span
+                                class="absolute bottom-0 left-1/2 w-0 h-[2px] bg-primary group-hover:w-full group-hover:left-0 transition-all duration-300"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services Section -->
+        <section class="py-32 px-8 md:px-16 bg-surface">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-24 space-y-4">
+                    <label class="font-label text-primary font-bold tracking-[0.2em] text-sm uppercase">Engineered
+                        Disciplines</label>
+                    <h2 class="font-headline text-5xl font-bold uppercase tracking-tighter">OUR SERVICES</h2>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div
+                        class="bg-surface-container group p-12 relative overflow-hidden transition-all duration-500 hover:bg-surface-bright">
+                        <div
+                            class="absolute top-0 right-0 p-8 opacity-10 scale-150 group-hover:opacity-20 transition-opacity">
+                            <span class="material-symbols-outlined text-8xl"
+                                style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+                        </div>
+                        <div class="relative z-10 space-y-6">
+                            <div
+                                class="w-16 h-16 bg-primary/10 flex items-center justify-center text-primary mb-8 rounded-md group-hover:bg-primary group-hover:text-on-primary transition-colors duration-300">
+                                <span class="material-symbols-outlined text-3xl"
+                                    style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+                            </div>
+                            <h3 class="font-headline text-2xl font-bold uppercase tracking-tight">Weight Training</h3>
+                            <p class="font-body text-on-surface-variant leading-relaxed">
+                                Forge steel muscles with our elite strength equipment and heavy-duty lifting zones
+                                designed for serious gains.
+                            </p>
+                            <a class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-primary hover:gap-4 transition-all"
+                                href="#">
+                                Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div
+                        class="bg-surface-container group p-12 relative overflow-hidden transition-all duration-500 hover:bg-surface-bright">
+                        <div
+                            class="absolute top-0 right-0 p-8 opacity-10 scale-150 group-hover:opacity-20 transition-opacity">
+                            <span class="material-symbols-outlined text-8xl"
+                                style="font-variation-settings: 'FILL' 1;">directions_run</span>
+                        </div>
+                        <div class="relative z-10 space-y-6">
+                            <div
+                                class="w-16 h-16 bg-primary/10 flex items-center justify-center text-primary mb-8 rounded-md group-hover:bg-primary group-hover:text-on-primary transition-colors duration-300">
+                                <span class="material-symbols-outlined text-3xl"
+                                    style="font-variation-settings: 'FILL' 1;">directions_run</span>
+                            </div>
+                            <h3 class="font-headline text-2xl font-bold uppercase tracking-tight">High-Velocity Cardio
+                            </h3>
+                            <p class="font-body text-on-surface-variant leading-relaxed">
+                                Accelerate your metabolism with state-of-the-art endurance tech and high-intensity
+                                interval programs.
+                            </p>
+                            <a class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-primary hover:gap-4 transition-all"
+                                href="#">
+                                Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div
+                        class="bg-surface-container group p-12 relative overflow-hidden transition-all duration-500 hover:bg-surface-bright">
+                        <div
+                            class="absolute top-0 right-0 p-8 opacity-10 scale-150 group-hover:opacity-20 transition-opacity">
+                            <span class="material-symbols-outlined text-8xl"
+                                style="font-variation-settings: 'FILL' 1;">person_apron</span>
+                        </div>
+                        <div class="relative z-10 space-y-6">
+                            <div
+                                class="w-16 h-16 bg-primary/10 flex items-center justify-center text-primary mb-8 rounded-md group-hover:bg-primary group-hover:text-on-primary transition-colors duration-300">
+                                <span class="material-symbols-outlined text-3xl"
+                                    style="font-variation-settings: 'FILL' 1;">person_apron</span>
+                            </div>
+                            <h3 class="font-headline text-2xl font-bold uppercase tracking-tight">Personal Trainer</h3>
+                            <p class="font-body text-on-surface-variant leading-relaxed">
+                                Work one-on-one with elite performance coaches to engineer a custom path toward your
+                                physical peak.
+                            </p>
+                            <a class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-primary hover:gap-4 transition-all"
+                                href="#">
+                                Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="relative py-32 px-8 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover brightness-50"
+                    data-alt="Wide shot of a modern, minimal gym floor at night with neon red accents reflecting off black rubber flooring"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAucRD1QzaPH5_xcQ5dUfYMtTm3WTUmfAUmRxLxAVEoR5yhEDRMTqggO-5KJFvMvHfIJx8Hu6UYYVvLTMxJxNSQ3tcKiWy_xYpHNZ7-x_SFqiW8bD4KD_fvtcDTVn7p79DCzLpUB5XRA0PjpRWa3uvUDh90CcUmx8N1mIKX67o_APRJwY_bQVlXR1KKIQKF6hAKntY2khGt4bt0hFzOA8lDNLw_DNFuibCg125SvUjLWLX7cZQcjlGPEj86CJSJdgDSIZeLomv7PpPV" />
+                <div class="absolute inset-0 bg-background/80"></div>
+            </div>
+            <div class="relative z-10 max-w-5xl mx-auto text-center space-y-12">
+                <h2 class="font-headline text-5xl md:text-7xl font-extrabold uppercase tracking-tighter leading-none">
+                    START YOUR FITNESS <br /> JOURNEY <span class="text-primary italic">TODAY</span>
+                </h2>
+                <div class="flex justify-center">
+                    <button
+                        class="bg-primary text-on-primary px-16 py-5 font-bold uppercase tracking-widest text-lg rounded-md hover:scale-110 hover:rotate-2 transition-all duration-300 shadow-2xl shadow-primary/30">
+                        Join Now
+                    </button>
+                </div>
+                <p class="text-zinc-500 font-label tracking-widest text-xs">NO CONTRACTS. NO EXCUSES. JUST PERFORMANCE.
+                </p>
+            </div>
+        </section>
+    </main>
+    <!-- Footer Shell -->
+    <footer class="bg-zinc-950 py-12 flex flex-col items-center gap-8 px-8 w-full border-t border-white/5">
+        <div class="text-xl font-black italic text-white tracking-tighter">KINETIC</div>
+        <div class="flex flex-wrap justify-center gap-8 font-manrope text-xs tracking-widest uppercase text-zinc-500">
+            <a class="hover:text-red-400 transition-colors" href="#">Privacy Policy</a>
+            <a class="hover:text-red-400 transition-colors" href="#">Terms of Service</a>
+            <a class="hover:text-red-400 transition-colors" href="#">Membership Agreement</a>
+        </div>
+        <div class="text-center">
+            <p class="font-manrope text-[10px] tracking-widest uppercase text-zinc-600">
+                © 2024 KINETIC HIGH-END FITNESS. ALL RIGHTS RESERVED.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
